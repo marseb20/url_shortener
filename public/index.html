@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acortador y Monitor de URLs</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <h1>Acortador y Monitor de URLs</h1>
+            <p class="subtitle">
+                Acorta enlaces, redirige usuarios y consulta estadísticas de visitas.
+            </p>
+
+            <div class="form-section">
+                <h2>Acortar URL</h2>
+                <label for="urlInput">URL original</label>
+                <input
+                    type="text"
+                    id="urlInput"
+                    placeholder="https://ejemplo.com/pagina"
+                    autocomplete="off"
+                >
+                <button id="shortenBtn">Acortar URL</button>
+                <div id="shortenMessage" class="message"></div>
+                <div id="shortenResult" class="result hidden"></div>
+            </div>
+
+            <hr>
+
+            <div class="form-section">
+                <h2>Consultar estadísticas</h2>
+                <label for="codeInput">Código corto</label>
+                <input
+                    type="text"
+                    id="codeInput"
+                    placeholder="Ej: google1"
+                    autocomplete="off"
+                >
+                <button id="statsBtn">Ver estadísticas</button>
+                <div id="statsMessage" class="message"></div>
+                <div id="statsResult" class="result hidden"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
